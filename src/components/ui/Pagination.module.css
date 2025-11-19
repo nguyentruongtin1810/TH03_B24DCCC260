@@ -1,0 +1,52 @@
+
+.paginationWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.info {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.pageNav {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.pageButton {
+    background-color: white;
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    color: #4b5563;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.pageButton:hover:not(:disabled) {
+    background-color: #f3f4f6;
+}
+
+.pageButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.activePage {
+    background-color: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+.activePage:hover {
+    background-color: #2563eb !important;
+}
+
